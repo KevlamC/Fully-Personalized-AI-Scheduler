@@ -1,0 +1,182 @@
+import { Task, Schedule, EnergyAnalysis, OverwhelmAnalysis } from './types';
+
+export const mockTasks: Task[] = [
+  {
+    id: '1',
+    title: 'Leetcode Practice',
+    duration: 90,
+    deadline: '2025-12-15T23:59:59Z',
+    priority_score: 4,
+    category: 'DEEP_WORK',
+    energy_type: 'DEEP',
+    progression_path: 'GROWING',
+    time_structure: 'DAILY',
+    lifecycle_status: 'TEMPORARY',
+    mood_required: 'HIGH',
+    break_required: 15,
+    dependencies: [],
+    overwhelm_risk: 'MEDIUM',
+    avoidance_signals: ['perfectionism', 'high_difficulty'],
+    seasonal_periods: [],
+    times_skipped: 2,
+    times_rescheduled: 1,
+    last_completed: '2025-12-12T10:30:00Z',
+    completion_count: 8,
+    created_at: '2025-12-01T00:00:00Z',
+    updated_at: '2025-12-12T10:30:00Z'
+  },
+  {
+    id: '2',
+    title: 'Job Interview Prep',
+    duration: 90,
+    deadline: '2025-12-20T23:59:59Z',
+    priority_score: 5,
+    category: 'DEEP_WORK',
+    energy_type: 'DEEP',
+    progression_path: 'GROWING',
+    time_structure: 'DAILY',
+    lifecycle_status: 'TEMPORARY',
+    mood_required: 'HIGH',
+    break_required: 15,
+    dependencies: [],
+    overwhelm_risk: 'HIGH',
+    avoidance_signals: ['perfectionism', 'uncertain_outcome'],
+    seasonal_periods: [],
+    times_skipped: 1,
+    times_rescheduled: 3,
+    last_completed: '2025-12-11T14:00:00Z',
+    completion_count: 5,
+    created_at: '2025-12-05T00:00:00Z',
+    updated_at: '2025-12-12T10:30:00Z'
+  },
+  {
+    id: '3',
+    title: 'Daily Review',
+    duration: 30,
+    deadline: null,
+    priority_score: 3,
+    category: 'CASUAL',
+    energy_type: 'LOW',
+    progression_path: 'STATIC',
+    time_structure: 'DAILY',
+    lifecycle_status: 'PERMANENT',
+    mood_required: 'NEUTRAL',
+    break_required: null,
+    dependencies: [],
+    overwhelm_risk: 'LOW',
+    avoidance_signals: [],
+    seasonal_periods: [],
+    times_skipped: 0,
+    times_rescheduled: 0,
+    last_completed: '2025-12-12T08:00:00Z',
+    completion_count: 45,
+    created_at: '2025-11-01T00:00:00Z',
+    updated_at: '2025-12-12T08:00:00Z'
+  },
+  {
+    id: '4',
+    title: 'Yoga & Meditation',
+    duration: 60,
+    deadline: null,
+    priority_score: 3,
+    category: 'CASUAL',
+    energy_type: 'RESTORATIVE',
+    progression_path: 'STATIC',
+    time_structure: 'DAILY',
+    lifecycle_status: 'PERMANENT',
+    mood_required: 'CAN_DO_UNMOTIVATED',
+    break_required: null,
+    dependencies: [],
+    overwhelm_risk: 'LOW',
+    avoidance_signals: [],
+    seasonal_periods: [],
+    times_skipped: 5,
+    times_rescheduled: 2,
+    last_completed: '2025-12-11T18:00:00Z',
+    completion_count: 20,
+    created_at: '2025-11-15T00:00:00Z',
+    updated_at: '2025-12-12T10:30:00Z'
+  },
+  {
+    id: '5',
+    title: 'Side Project - React App',
+    duration: 120,
+    deadline: '2025-12-30T23:59:59Z',
+    priority_score: 4,
+    category: 'DEEP_WORK',
+    energy_type: 'DEEP',
+    progression_path: 'GROWING',
+    time_structure: 'WEEKLY',
+    lifecycle_status: 'TEMPORARY',
+    mood_required: 'HIGH',
+    break_required: 15,
+    dependencies: [],
+    overwhelm_risk: 'HIGH',
+    avoidance_signals: ['ambiguous_scope', 'growing_difficulty'],
+    seasonal_periods: [],
+    times_skipped: 3,
+    times_rescheduled: 4,
+    last_completed: '2025-12-08T15:00:00Z',
+    completion_count: 3,
+    created_at: '2025-11-20T00:00:00Z',
+    updated_at: '2025-12-12T10:30:00Z'
+  },
+  {
+    id: '6',
+    title: 'Gaming & Relaxation',
+    duration: 60,
+    deadline: null,
+    priority_score: 2,
+    category: 'CASUAL',
+    energy_type: 'ENERGIZING',
+    progression_path: 'STATIC',
+    time_structure: 'AS_NEEDED',
+    lifecycle_status: 'PERMANENT',
+    mood_required: 'CAN_DO_UNMOTIVATED',
+    break_required: null,
+    dependencies: [],
+    overwhelm_risk: 'LOW',
+    avoidance_signals: [],
+    seasonal_periods: [],
+    times_skipped: 0,
+    times_rescheduled: 0,
+    last_completed: '2025-12-12T20:00:00Z',
+    completion_count: 30,
+    created_at: '2025-11-01T00:00:00Z',
+    updated_at: '2025-12-12T20:00:00Z'
+  }
+];
+
+export const mockEnergyAnalysis: EnergyAnalysis = {
+  total_energy_needed: 45.3,
+  sustainability_percentage: 45,
+  sustainability_level: 'HEALTHY',
+  warnings: [],
+  recommendations: [
+    'Good balance of deep work and recovery',
+    'Consider adding one more energizing activity'
+  ],
+  daily_breakdown: [
+    { date: '2025-12-13', energy: 12.5, capacity_used: '45%', is_sustainable: true },
+    { date: '2025-12-14', energy: 10.0, capacity_used: '36%', is_sustainable: true },
+    { date: '2025-12-15', energy: 15.3, capacity_used: '55%', is_sustainable: true }
+  ]
+};
+
+export const mockOverwhelmAnalysis: OverwhelmAnalysis = {
+  level: 'MODERATE',
+  message: 'Overall manageable with 1 yellow flag to monitor',
+  red_flags: [],
+  yellow_flags: [
+    {
+      type: 'TOO_MANY_GROWING_TASKS',
+      details: 'Leetcode, Job Prep, Side Project',
+      warning: 'Will exceed capacity in 8 weeks'
+    }
+  ],
+  task_risks: [
+    { task_id: '1', avoidance_risk_score: 2, why: 'Growing difficulty + high mood requirement' },
+    { task_id: '2', avoidance_risk_score: 3, why: 'Perfectionism + uncertain outcome' },
+    { task_id: '5', avoidance_risk_score: 3, why: 'Ambiguous scope + growing difficulty' }
+  ]
+};
